@@ -20,9 +20,9 @@ Encoding: UTF-8
 LazyData: true
 URL: https://github.com/PouyaRoudaki/FORD
 BugReports: https://github.com/PouyaRoudaki/FORD/issues
-RoxygenNote: 7.3.2
 Suggests: knitr, rmarkdown, markdown, xfun, testthat, minerva, devtools, FOCI, XICOR, KPC, dplyr, ggplot2
 VignetteBuilder: knitr
-Depends: R (>= 3.6.0), data.table
-Imports: RANN, parallel
+Depends: R (>= 3.6.0)
+Imports: data.table, RANN, parallel
 NeedsCompilation: no
+Config/roxygen2/version: 8.0.0
