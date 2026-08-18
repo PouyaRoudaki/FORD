@@ -162,7 +162,7 @@ ford_main <- function(Y, X, dist.type.X = "continuous", num_features = NULL, sto
 #' order of predictive power, and \code{step_nu}, listing
 #' the 'irdc' values. Typically the latter will begin to level off at
 #' some point, with additional marginal improvements being small.
-#' @import data.table
+#' @importFrom data.table data.table
 #' @export
 #' @author Mona Azadkia, Pouya Roudaki
 #' @references Azadkia, M. and Roudaki, P. (2025). A New Measure Of Dependence: Integrated R2
